@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoPulse | Pledge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrapper">
+      <a class="brand" href="index.html">EcoPulse</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="causes.html">Causes</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="cloud.html">Green Cloud</a>
+        <a class="active" href="pledge.html">Pledge</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <h1>Take a Climate Pledge</h1>
+      <p>Choose one small habit you can follow consistently this semester.</p>
+    </div>
+
+    <div class="pledge-box">
+      <div class="counter-banner">
+        Total Student Pledges: <span id="pledgeCount">128</span>
+      </div>
+
+      <form id="pledgeForm">
+        <div class="form-group">
+          <label for="studentName">Your Name</label>
+          <input type="text" id="studentName" placeholder="Enter your name" />
+        </div>
+
+        <div class="form-group">
+          <label for="climateAction">Select a Habit</label>
+          <select id="climateAction">
+            <option value="Turn off lights and fans when leaving a room">
+              Turn off lights and fans when leaving a room
+            </option>
+            <option value="Carry a reusable water bottle every day">
+              Carry a reusable water bottle every day
+            </option>
+            <option value="Use public transport or walk for short trips">
+              Use public transport or walk for short trips
+            </option>
+            <option value="Reduce screen brightness and close unused tabs">
+              Reduce screen brightness and close unused tabs
+            </option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Submit Pledge</button>
+      </form>
+
+      <p id="statusMessage" class="status-msg"></p>
+    </div>
+  </main>
+
+  <footer>
+    EcoPulse &bull; First-Year B.Tech CSIT Project (Web Development &amp; Cloud Computing)
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
