@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An interactive climate change awareness website: causes, effects, a footprint calculator and a quiz.">
+<meta name="theme-color" content="#0b2a35">
+<title>Home | Warming Planet</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌍%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="container">
+<a class="logo" href="index.html">Warming Planet</a>
+<ul id="menu"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="causes.html">Causes</a></li><li><a href="effects.html">Effects</a></li><li><a href="action.html">Take Action</a></li><li><a href="quiz.html">Quiz</a></li></ul>
+<button class="icon-btn" id="theme" aria-label="Toggle dark mode">🌙</button>
+<button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></header>
+<section class="hero"><div class="container">
+<div>
+<h1>Our planet is running a fever.</h1>
+<p class="lead">Each stripe below is a stretch of years, from cooler (blue) to hotter (red). Learn what drives the change, see what is at stake, and find out what you can do.</p>
+<div class="hero-actions"><a class="btn" href="action.html">Calculate your footprint</a><a class="btn ghost" href="causes.html">Learn the causes</a></div>
+</div>
+<img class="hero-art" src="earth.png" alt="Illustration of Earth with a rising thermometer">
+</div>
+<div class="stripes" role="img" aria-label="Warming stripes: global temperature rising from blue to red"></div></section>
+<main id="main">
+<section class="section"><div class="container">
+<div class="section-head"><h2>The numbers right now</h2><p>Three figures that describe where we stand.</p></div>
+<div class="stats">
+<div class="stat"><b><span data-count="1.2">0</span>°C</b><span class="l">warming since the 1800s</span></div>
+<div class="stat"><b><span data-count="420">0</span> ppm</b><span class="l">CO₂ in the air (about 280 before industry)</span></div>
+<div class="stat"><b><span data-count="20">0</span> cm</b><span class="l">sea level rise since 1900</span></div>
+<div class="stat"><b><span data-count="1.5">0</span>°C</b><span class="l">the Paris Agreement goal</span></div>
+</div></div></section>
+<section class="section" style="padding-top:0"><div class="container">
+<div class="section-head"><h2>Explore the project</h2></div>
+<div class="grid">
+<a class="card red" href="causes.html"><h3>Causes</h3><p>Where greenhouse gases come from, with a breakdown by sector.</p></a>
+<a class="card red" href="effects.html"><h3>Effects</h3><p>An interactive look at what each degree of warming means.</p></a>
+<a class="card green" href="action.html"><h3>Take Action</h3><p>Footprint calculator, weekly checklist and a pledge wall.</p></a>
+<a class="card green" href="quiz.html"><h3>Quiz</h3><p>Eight questions to test what you have learned.</p></a>
+</div></div></section>
+<section class="section" style="padding-top:0"><div class="container">
+<div class="section-head"><h2>Myth or fact?</h2><p>Tap a card to reveal the facts.</p></div>
+<div class="grid">
+<button class="flip" aria-pressed="false"><span class="front"><b>Myth</b>"It snowed today, so global warming isn't real."<small>Tap to reveal</small></span><span class="back"><b>Fact</b>Weather is short-term; climate is the long-term average. The long-term trend is clearly warming.</span></button>
+<button class="flip" aria-pressed="false"><span class="front"><b>Myth</b>"Climate has always changed naturally."<small>Tap to reveal</small></span><span class="back"><b>Fact</b>True, but today's warming is far faster and matches human CO₂ emissions.</span></button>
+<button class="flip" aria-pressed="false"><span class="front"><b>Myth</b>"One person's actions don't matter."<small>Tap to reveal</small></span><span class="back"><b>Fact</b>Individual habits add up, influence markets and push leaders to act.</span></button>
+<button class="flip" aria-pressed="false"><span class="front"><b>Myth</b>"It's too late to do anything."<small>Tap to reveal</small></span><span class="back"><b>Fact</b>Every fraction of a degree we avoid reduces harm. Action still matters.</span></button>
+</div></div></section>
+<section class="section" style="padding-top:0"><div class="container two">
+<div><div class="section-head"><h2>Quick answers</h2></div>
+<details><summary>What is the difference between weather and climate?</summary><p>Weather is what happens today or this week. Climate is the average pattern over 30 years or more.</p></details>
+<details><summary>What does "net zero" mean?</summary><p>Balancing the greenhouse gases we emit with the amount we remove, so the total added to the air is zero.</p></details>
+<details><summary>Is renewable energy enough?</summary><p>It is a major part of the answer, alongside using less energy, protecting forests and cleaning up industry and farming.</p></details></div>
+<div class="panel"><h2>Stay informed</h2><p>Get simple climate tips. (Demo form: your email is saved only in your browser.)</p>
+<form id="news" class="inline-form" novalidate><label class="sr" for="email" style="position:absolute;left:-999px">Email address</label><input type="email" id="email" placeholder="you@example.com" required><button class="btn" type="submit">Subscribe</button></form></div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><h3>Warming Planet</h3><p>A student project that explains climate change and helps people take simple, practical action.</p></div>
+<div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="causes.html">Causes</a></li><li><a href="effects.html">Effects</a></li><li><a href="action.html">Take Action</a></li><li><a href="quiz.html">Quiz</a></li></ul></div>
+<div><h3>Learn more</h3><ul>
+<li><a href="https://climate.nasa.gov" target="_blank" rel="noopener">NASA Climate</a></li>
+<li><a href="https://www.ipcc.ch" target="_blank" rel="noopener">IPCC Reports</a></li>
+<li><a href="https://www.climate.gov" target="_blank" rel="noopener">NOAA Climate.gov</a></li>
+<li><a href="https://www.un.org/en/climatechange" target="_blank" rel="noopener">UN Climate Action</a></li>
+</ul></div>
+</div>
+<p class="legal">© 2026 Warming Planet. Student project supporting UN Sustainable Development Goal 13 (Climate Action). Figures are approximate.</p>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>

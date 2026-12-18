@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the effects of global warming with an interactive explorer, charts and a glacier slider.">
+<meta name="theme-color" content="#0b2a35">
+<title>Effects | Warming Planet</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌍%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="container">
+<a class="logo" href="index.html">Warming Planet</a>
+<ul id="menu"><li><a href="index.html">Home</a></li><li><a href="causes.html">Causes</a></li><li><a href="effects.html" aria-current="page">Effects</a></li><li><a href="action.html">Take Action</a></li><li><a href="quiz.html">Quiz</a></li></ul>
+<button class="icon-btn" id="theme" aria-label="Toggle dark mode">🌙</button>
+<button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></header>
+<section class="page-hero"><div class="container">
+<p class="crumbs"><a href="index.html">Home</a> / Effects</p>
+<h1>What are the effects?</h1><p class="lead">Every extra fraction of a degree makes the impacts worse. Explore them below.</p>
+<button class="btn ghost small" data-share>Share this page</button>
+</div></section>
+<main id="main">
+<section class="section"><div class="container"><div class="panel">
+<h2>How much does each degree matter?</h2>
+<label for="temp" style="font-weight:400">Global warming above pre-industrial levels</label>
+<input type="range" id="temp" min="1" max="3" step="0.5" value="1.5">
+<output id="tempOut" for="temp">+1.5°C</output><p id="tempText" aria-live="polite"></p>
+</div></div></section>
+<section class="section" style="padding-top:0"><div class="container">
+<div class="section-head"><h2>Impacts by area</h2></div>
+<div class="tabs" role="tablist" aria-label="Impact areas">
+<button class="tab" role="tab" id="t-heat" aria-selected="true" aria-controls="p-heat">Heat</button>
+<button class="tab" role="tab" id="t-water" aria-selected="false" aria-controls="p-water">Water</button>
+<button class="tab" role="tab" id="t-food" aria-selected="false" aria-controls="p-food">Food</button>
+<button class="tab" role="tab" id="t-nature" aria-selected="false" aria-controls="p-nature">Nature</button>
+</div>
+<div class="card" role="tabpanel" id="p-heat" aria-labelledby="t-heat"><h3>Extreme heat</h3><p>Heatwaves are longer and hotter. This harms health, outdoor workers, power grids and city life.</p></div>
+<div class="card" role="tabpanel" id="p-water" aria-labelledby="t-water" hidden><h3>Water and sea level</h3><p>Glaciers and ice sheets are shrinking and the sea is rising. Rainfall is more erratic, bringing floods in some places and droughts in others.</p></div>
+<div class="card" role="tabpanel" id="p-food" aria-labelledby="t-food" hidden><h3>Food security</h3><p>Heat, drought and changing seasons reduce crop yields and raise food prices.</p></div>
+<div class="card" role="tabpanel" id="p-nature" aria-labelledby="t-nature" hidden><h3>Nature</h3><p>Coral reefs bleach, species lose habitat, and wildfires burn more land.</p></div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="container two">
+<div><div class="section-head"><h2>Glacier: then and now</h2><p>Drag the slider to compare a cold climate with a warmer one.</p></div>
+<div class="compare"><img src="ice-before.png" alt="Large glacier meeting a calm sea"><div class="after"><img src="ice-after.png" alt="Smaller glacier, higher sea and hotter sun"></div><div class="line"></div><span style="left:10px">Before</span><span style="right:10px">After</span>
+<input type="range" id="cmp" min="0" max="100" value="50" aria-label="Compare before and after"></div></div>
+<div><div class="section-head"><h2>The data</h2></div>
+<div class="tabs"><button class="tab" data-chart="temp" aria-selected="true">Temperature</button><button class="tab" data-chart="co2" aria-selected="false">CO₂ level</button></div>
+<canvas id="chart" width="800" height="400" role="img" aria-label="Line chart of climate data"></canvas><p class="note" id="chartNote"></p></div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><h3>Warming Planet</h3><p>A student project that explains climate change and helps people take simple, practical action.</p></div>
+<div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="causes.html">Causes</a></li><li><a href="effects.html">Effects</a></li><li><a href="action.html">Take Action</a></li><li><a href="quiz.html">Quiz</a></li></ul></div>
+<div><h3>Learn more</h3><ul>
+<li><a href="https://climate.nasa.gov" target="_blank" rel="noopener">NASA Climate</a></li>
+<li><a href="https://www.ipcc.ch" target="_blank" rel="noopener">IPCC Reports</a></li>
+<li><a href="https://www.climate.gov" target="_blank" rel="noopener">NOAA Climate.gov</a></li>
+<li><a href="https://www.un.org/en/climatechange" target="_blank" rel="noopener">UN Climate Action</a></li>
+</ul></div>
+</div>
+<p class="legal">© 2026 Warming Planet. Student project supporting UN Sustainable Development Goal 13 (Climate Action). Figures are approximate.</p>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>

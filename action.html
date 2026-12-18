@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calculate your carbon footprint, track weekly habits and make a climate pledge.">
+<meta name="theme-color" content="#0b2a35">
+<title>Take Action | Warming Planet</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌍%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="container">
+<a class="logo" href="index.html">Warming Planet</a>
+<ul id="menu"><li><a href="index.html">Home</a></li><li><a href="causes.html">Causes</a></li><li><a href="effects.html">Effects</a></li><li><a href="action.html" aria-current="page">Take Action</a></li><li><a href="quiz.html">Quiz</a></li></ul>
+<button class="icon-btn" id="theme" aria-label="Toggle dark mode">🌙</button>
+<button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></header>
+<section class="page-hero"><div class="container">
+<p class="crumbs"><a href="index.html">Home</a> / Take Action</p>
+<h1>What can we do?</h1><p class="lead">Measure your footprint, build better habits and make a public pledge.</p>
+<button class="btn ghost small" data-share>Share this page</button>
+</div></section>
+<main id="main">
+<section class="section"><div class="container two">
+<div><div class="section-head"><h2>Everyday solutions</h2><p>Governments and companies must lead, but personal choices add up.</p></div>
+<div class="grid" style="grid-template-columns:1fr 1fr">
+<div class="card green"><h3>Save energy</h3><p>LED bulbs, switching off devices, solar power.</p></div>
+<div class="card green"><h3>Travel smarter</h3><p>Walk, cycle, share rides, use metro or bus.</p></div>
+<div class="card green"><h3>Waste less</h3><p>Plan meals, reuse and recycle.</p></div>
+<div class="card green"><h3>Plant trees</h3><p>Join a local plantation drive.</p></div></div></div>
+<figure class="fig"><img src="forest.png" alt="Green forest and hills under a bright sun"><figcaption>Trees absorb CO₂ and cool the air around them.</figcaption></figure>
+</div></section>
+<section class="section" style="padding-top:0"><div class="container two">
+<div><div class="section-head"><h2>Carbon footprint calculator</h2><p>A rough yearly estimate from your usual habits.</p></div>
+<form id="calc">
+<label for="km">Kilometres by car or bike per week</label><input type="number" id="km" min="0" value="50">
+<label for="kwh">Electricity used per month (kWh)</label><input type="number" id="kwh" min="0" value="150">
+<label for="meat">Meat meals per week</label><input type="number" id="meat" min="0" value="4">
+<label for="flights">Flights per year</label><input type="number" id="flights" min="0" value="1">
+<p style="margin-top:1.2rem"><button class="btn" type="submit">Calculate</button></p></form></div>
+<div class="result-box" id="result" aria-live="polite"><h3>Your result</h3><p class="muted">Fill in the form and press Calculate to see your yearly footprint and which area matters most.</p></div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="container two">
+<div><div class="section-head"><h2>My weekly eco-checklist</h2><p>Your ticks are saved on this device.</p></div>
+<div class="progress"><span id="habitBar"></span></div><p class="note" id="habitText"></p>
+<div class="checks" id="habits">
+<label><input type="checkbox"> Used public transport, cycled or walked</label>
+<label><input type="checkbox"> Switched off unused lights and devices</label>
+<label><input type="checkbox"> Had at least 3 plant-based meals</label>
+<label><input type="checkbox"> Avoided single-use plastic</label>
+<label><input type="checkbox"> Wasted no food</label>
+<label><input type="checkbox"> Shared a climate fact with someone</label>
+<label><input type="checkbox"> Took shorter showers</label></div></div>
+<div><div class="section-head"><h2>Pledge wall</h2><p>Pledges made so far: <b id="pledgeCount">0</b></p></div>
+<form id="pledge"><label for="pname">Your name</label><input type="text" id="pname" maxlength="30" required>
+<label for="pact">I will...</label><select id="pact"><option>use public transport more</option><option>plant a tree</option><option>switch to LED bulbs</option><option>waste less food</option><option>eat more plant-based meals</option></select>
+<p style="margin-top:1rem"><button class="btn" type="submit">Add my pledge</button> <button class="btn dark small" type="button" id="clearPledges">Clear all</button></p></form>
+<ul id="pledges"></ul></div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container">
+<div class="footer-grid">
+<div><h3>Warming Planet</h3><p>A student project that explains climate change and helps people take simple, practical action.</p></div>
+<div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="causes.html">Causes</a></li><li><a href="effects.html">Effects</a></li><li><a href="action.html">Take Action</a></li><li><a href="quiz.html">Quiz</a></li></ul></div>
+<div><h3>Learn more</h3><ul>
+<li><a href="https://climate.nasa.gov" target="_blank" rel="noopener">NASA Climate</a></li>
+<li><a href="https://www.ipcc.ch" target="_blank" rel="noopener">IPCC Reports</a></li>
+<li><a href="https://www.climate.gov" target="_blank" rel="noopener">NOAA Climate.gov</a></li>
+<li><a href="https://www.un.org/en/climatechange" target="_blank" rel="noopener">UN Climate Action</a></li>
+</ul></div>
+</div>
+<p class="legal">© 2026 Warming Planet. Student project supporting UN Sustainable Development Goal 13 (Climate Action). Figures are approximate.</p>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
